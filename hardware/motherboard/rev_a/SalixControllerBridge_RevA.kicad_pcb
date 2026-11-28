@@ -60608,5 +60608,140 @@
 		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4200013")
 	)
 
+	(segment
+		(start 103.6375 71.675)
+		(end 102.5 71.675)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/USB HUB {slash} INPUT INTERFACE/PRIMARY_ENABLE_N")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4210001")
+	)
+
+	(segment
+		(start 102.5 71.675)
+		(end 99.425 74.75)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/USB HUB {slash} INPUT INTERFACE/PRIMARY_ENABLE_N")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4210002")
+	)
+
+	(segment
+		(start 99.425 74.75)
+		(end 98.75 74.75)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/USB HUB {slash} INPUT INTERFACE/PRIMARY_ENABLE_N")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4210003")
+	)
+
+	(segment
+		(start 98.75 74.75)
+		(end 98.75 81.5)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/USB HUB {slash} INPUT INTERFACE/PRIMARY_ENABLE_N")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4210004")
+	)
+
+	(segment
+		(start 98.75 81.5)
+		(end 97.25 83)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/USB HUB {slash} INPUT INTERFACE/PRIMARY_ENABLE_N")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4210005")
+	)
+
+	(segment
+		(start 97.25 83)
+		(end 96.25 83)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/USB HUB {slash} INPUT INTERFACE/PRIMARY_ENABLE_N")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4210006")
+	)
+
+	(segment
+		(start 96.25 83)
+		(end 83.5 95.75)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/USB HUB {slash} INPUT INTERFACE/PRIMARY_ENABLE_N")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4210007")
+	)
+
+	(segment
+		(start 83.5 95.75)
+		(end 83.5 104.5)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/USB HUB {slash} INPUT INTERFACE/PRIMARY_ENABLE_N")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4210008")
+	)
+
+	(segment
+		(start 83.5 104.5)
+		(end 79.5 108.5)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/USB HUB {slash} INPUT INTERFACE/PRIMARY_ENABLE_N")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4210009")
+	)
+
+	(segment
+		(start 79.5 108.5)
+		(end 78.5 108.5)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/USB HUB {slash} INPUT INTERFACE/PRIMARY_ENABLE_N")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4210010")
+	)
+
+	(segment
+		(start 78.5 108.5)
+		(end 72 115)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/USB HUB {slash} INPUT INTERFACE/PRIMARY_ENABLE_N")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4210011")
+	)
+
+	(segment
+		(start 72 115)
+		(end 72 115.75)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/USB HUB {slash} INPUT INTERFACE/PRIMARY_ENABLE_N")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4210012")
+	)
+
+	(via
+		(at 102.5 71.675)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "/USB HUB {slash} INPUT INTERFACE/PRIMARY_ENABLE_N")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4210013")
+	)
+
+	(via
+		(at 98.75 74.75)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "/USB HUB {slash} INPUT INTERFACE/PRIMARY_ENABLE_N")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4210014")
+	)
+
+	(via
+		(at 98.75 81.5)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "/USB HUB {slash} INPUT INTERFACE/PRIMARY_ENABLE_N")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4210015")
+	)
+
 	(embedded_fonts no)
 )
