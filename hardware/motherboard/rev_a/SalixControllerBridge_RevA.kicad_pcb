@@ -60743,5 +60743,59 @@
 		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4210015")
 	)
 
+	(segment
+		(start 107.9 33.425)
+		(end 107 34.325)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4220001")
+	)
+
+	(segment
+		(start 107 34.325)
+		(end 106.3 34.325)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4220002")
+	)
+
+	(via
+		(at 106.3 34.325)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4220003")
+	)
+
+	(segment
+		(start 107.9 57.425)
+		(end 107 58.325)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4220004")
+	)
+
+	(segment
+		(start 107 58.325)
+		(end 106.3 58.325)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4220005")
+	)
+
+	(via
+		(at 106.3 58.325)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4220006")
+	)
+
 	(embedded_fonts no)
 )
