@@ -60851,5 +60851,140 @@
 		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4230006")
 	)
 
+	(segment
+		(start 96.78 71.62)
+		(end 98.38 71.62)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "SERVICE_SPI_SCK")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4240001")
+	)
+
+	(segment
+		(start 98.38 71.62)
+		(end 100.25 69.75)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "SERVICE_SPI_SCK")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4240002")
+	)
+
+	(segment
+		(start 100.25 69.75)
+		(end 105.5 69.75)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "SERVICE_SPI_SCK")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4240003")
+	)
+
+	(segment
+		(start 105.5 69.75)
+		(end 108.25 72.5)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "SERVICE_SPI_SCK")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4240004")
+	)
+
+	(segment
+		(start 108.25 72.5)
+		(end 108.25 74.75)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "SERVICE_SPI_SCK")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4240005")
+	)
+
+	(segment
+		(start 108.25 74.75)
+		(end 110.75 77.25)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "SERVICE_SPI_SCK")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4240006")
+	)
+
+	(segment
+		(start 110.75 77.25)
+		(end 126.75 93.25)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "SERVICE_SPI_SCK")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4240007")
+	)
+
+	(segment
+		(start 126.75 93.25)
+		(end 133.5 93.25)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "SERVICE_SPI_SCK")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4240008")
+	)
+
+	(segment
+		(start 133.5 93.25)
+		(end 135.25 95)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "SERVICE_SPI_SCK")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4240009")
+	)
+
+	(segment
+		(start 135.25 95)
+		(end 135.25 96.25)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "SERVICE_SPI_SCK")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4240010")
+	)
+
+	(segment
+		(start 135.25 96.25)
+		(end 140 101)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "SERVICE_SPI_SCK")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4240011")
+	)
+
+	(segment
+		(start 140 101)
+		(end 147.275 101)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "SERVICE_SPI_SCK")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4240012")
+	)
+
+	(segment
+		(start 147.275 101)
+		(end 147.375 101.1)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "SERVICE_SPI_SCK")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4240013")
+	)
+
+	(via
+		(at 105.5 69.75)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "SERVICE_SPI_SCK")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4240014")
+	)
+
+	(via
+		(at 110.75 77.25)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "SERVICE_SPI_SCK")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4240015")
+	)
+
 	(embedded_fonts no)
 )
