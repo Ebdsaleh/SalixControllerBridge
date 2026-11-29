@@ -61494,4 +61494,12 @@
 		(net "/SERVICE {slash} DEBUG {slash} SUPERVISION/FAN0_5V")
 		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4310009")
 	)
+	(segment
+		(start 118.9125 99.65)
+		(end 133.175 99.65)
+		(width 0.8)
+		(layer "B.Cu")
+		(net "3V3_AUX")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4320001")
+	)
 )
