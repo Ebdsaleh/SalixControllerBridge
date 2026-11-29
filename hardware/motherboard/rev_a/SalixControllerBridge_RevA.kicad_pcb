@@ -60797,5 +60797,59 @@
 		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4220006")
 	)
 
+	(segment
+		(start 79 66.54)
+		(end 95 66.54)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "MGMT_I2C_SCL")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4230001")
+	)
+
+	(segment
+		(start 95 66.54)
+		(end 96.21 67.75)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "MGMT_I2C_SCL")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4230002")
+	)
+
+	(segment
+		(start 96.21 67.75)
+		(end 105.225 67.75)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "MGMT_I2C_SCL")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4230003")
+	)
+
+	(segment
+		(start 105.225 67.75)
+		(end 108.5 71.025)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "MGMT_I2C_SCL")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4230004")
+	)
+
+	(segment
+		(start 108.5 71.025)
+		(end 109.3625 71.025)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "MGMT_I2C_SCL")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4230005")
+	)
+
+	(via
+		(at 95 66.54)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "MGMT_I2C_SCL")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4230006")
+	)
+
 	(embedded_fonts no)
 )
