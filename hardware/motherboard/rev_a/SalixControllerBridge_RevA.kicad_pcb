@@ -62185,7 +62185,7 @@
 	(segment
 		(start 136.2 33.9)
 		(end 136.2 33.4)
-		(width 0.18)
+		(width 0.2)
 		(layer "F.Cu")
 		(net "/USB-C PD POWER INPUT/PD_RPD_G2")
 		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4500005")
