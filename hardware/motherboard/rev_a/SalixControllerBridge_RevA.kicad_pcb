@@ -57890,11 +57890,19 @@
 
 	(segment
 		(start 156.775 99)
-		(end 156.775 94)
+		(end 156.775 94.25)
 		(width 0.25)
 		(layer "F.Cu")
 		(net "TFT_BL_PWM")
 		(uuid "b71e8f23-62fc-4365-a5b2-e74bb3930002")
+	)
+	(segment
+		(start 156.775 94.25)
+		(end 156.775 94)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "TFT_BL_PWM")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4820001")
 	)
 
 	(segment
