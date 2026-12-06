@@ -66727,4 +66727,12 @@
 		(net "/USB-C PD POWER INPUT/PD_LDO3V3")
 		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4960008")
 	)
+	(segment
+		(start 126.975 46.4)
+		(end 127.9 50.2)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/USB-C PD POWER INPUT/PD_LDO3V3")
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb4970001")
+	)
 )
