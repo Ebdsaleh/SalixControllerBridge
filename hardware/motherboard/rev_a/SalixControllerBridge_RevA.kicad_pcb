@@ -50487,14 +50487,6 @@
 		(uuid "ad8fc145-5c23-4a19-bb02-000000000090")
 	)
 	(segment
-		(start 86.225 54.5)
-		(end 87.225 55.5)
-		(width 0.3)
-		(layer "F.Cu")
-		(net "3V3_AUX")
-		(uuid "ad8fc145-5c23-4a19-bb02-000000000092")
-	)
-	(segment
 		(start 87.225 55.5)
 		(end 87.225 57)
 		(width 0.3)
