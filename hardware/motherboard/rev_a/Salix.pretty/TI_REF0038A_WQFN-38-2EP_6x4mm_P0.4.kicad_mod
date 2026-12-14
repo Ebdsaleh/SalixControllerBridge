@@ -589,6 +589,13 @@
 		(thermal_bridge_angle 45)
 		(uuid "058c0f26-340c-4ed6-ad52-8d5e0a3c9fea")
 	)
+	(pad "31" smd rect
+		(at 0.37 -1.4 90)
+		(size 0.9 0.16)
+		(layers "F.Cu")
+		(thermal_bridge_angle 45)
+		(uuid "b71e8f23-62fc-4365-a5b2-e74bb5130002")
+	)
 	(pad "32" smd roundrect
 		(at -0.2 -1.925 90)
 		(size 0.6 0.65)
