@@ -2,6 +2,17 @@
 
 Status: **NOT FABRICATION READY**
 
+## Active Rev-A fabrication hold — U7 GND31 copper-only breakout (native #512; 2026-12-15 AEST)
+
+**Status: NATIVE KiCad GREEN FOR ROUTING; FABRICATOR/ASSEMBLY DFM UNVERIFIED — NOT RELEASED.** This is a manufacturing-risk record, not a request to modify the accepted PCB or an assertion of manufacturing acceptance.
+
+- Source main at engineering-validation checkpoint `82d1baf009dcc08b9234f0d8a0dcf445f8ab4519` (tree `55b14cb8ca39137f617eac1ff557c36e7ad59945`); exact-head native KiCad 10.0.8 workflow #512 `49241603096` succeeded, native artifact `16728214907`. Previous native #510 GREEN artifact `16175577005` and #511 RED artifact `16658325074` are preserved.
+- Actual native PCB DRC report comparison #510/#511/#512: unconnected items **30 / 29 / 29**; historical `lib_footprint_mismatch` warnings **21 / 21 / 21**; `track_width` violations **0 / 2 / 0**; **no other DRC categories**. GND was the sole gap reduction (#510 to #512); all other per-net gap counts were unchanged. Actual ERC reports are identical except the timestamp, with zero ERC errors.
+- U7 TPS25730ADREFR (TI REF0038A) corrected connection is a new **F.Cu-only**, duplicate-number-31 footprint copper land, local `(at 0.37 -1.4 90)`, size `(0.90 0.16)` mm, overlapping the original U7.31 land and exposed GND pad39. The matching project footprint library and PCB instance were updated together. The two previously failing 0.15mm GND tracks were removed; original solder-mask and paste apertures, thermal vias, fixed placement, power/ground topology and other copper remain untouched.
+- The local ideal geometry model found **0.165mm** copper clearance from the new GND land to U7.32 VBUS copper, above the existing **U7 footprint-intrinsic 0.125mm pad-to-pad** rule, and roughly **0.250mm** from the adjacent DRAIN track against the ordinary **0.200mm** track clearance. Native KiCad #512 accepted the geometry **without any new exception, rule change or ignored DRC category**. These figures and DRC success do **not** establish fab etch registration/yield or solder assembly suitability.
+- **Open manufacturing hold:** obtain fabricator review of 0.16mm copper feature width, 0.165mm VBUS copper separation, fabrication etch and finished-copper tolerances, minimum solder-mask web/registration and mask-covered bridge continuity, original paste aperture/stencil/reflow, solder wicking/bridging risk and pad39 thermal/ground integrity; confirm chosen finished copper/stackup and panel/DFM acceptance. Record evidence before Gerber release. Do not transmit an RFQ, buy parts, modify the copper or authorise manufacture based solely on native GREEN. The existing Rev-A release gate remains in force.
+
+
 This file is the fabrication gate for the Rev-A motherboard + universal front USB daughterboard design. ERC-clean does not by itself mean PCB-ready.
 
 ## Confirmed good / corrected
